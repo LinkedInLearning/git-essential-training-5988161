@@ -1,2 +1,2 @@
 Working with GIT's Status command.
-Working with commit messages
+Working with commit messagesg
